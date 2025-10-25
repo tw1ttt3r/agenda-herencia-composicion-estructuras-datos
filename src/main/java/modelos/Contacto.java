@@ -1,8 +1,10 @@
 package modelos;
 
+import interfaces.TarjetaContacto;
+
 import java.sql.Timestamp;
 
-public class Contacto {
+public class Contacto implements TarjetaContacto {
 
     private String nombre;
     private String fec_nac;
@@ -38,6 +40,10 @@ public class Contacto {
     }
 
     public String getCreacion() {
+        return "";
+    }
+
+    public String verTarjeta() {
         return "";
     }
 
