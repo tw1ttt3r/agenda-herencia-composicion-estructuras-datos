@@ -1,12 +1,13 @@
 package composicion;
 
+import clasesabstractas.TarjetaContacto;
 import modelos.AmigoSimplificado;
 import modelos.Contacto;
 
 /**
  * Clase ejemplo del proceso de Composición
  */
-public class AmigoColaborador {
+public class AmigoColaborador extends TarjetaContacto {
 
     private Contacto dataContacto;
     private AmigoSimplificado dataAmigo;
@@ -18,6 +19,17 @@ public class AmigoColaborador {
 
     public String getNombre() {
         return this.dataContacto.getNombre();
+    }
+
+    @Override
+    public String verTarjeta() {
+        return """
+                *******************************
+                * Nombre: %s                  
+                * Apodo: %s                   
+                * Creado: %s              
+                ******************************* 
+                """.formatted(this.getNombre(), this.dataAmigo.getApodo(), this.dataContacto.getCreacion());
     }
 
 }

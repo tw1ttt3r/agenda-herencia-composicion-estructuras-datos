@@ -1,8 +1,9 @@
+import clasesabstractas.Estructuras;
+import clasesabstractas.TarjetaContacto;
 import composicion.AmigoColaborador;
-import modelos.Amigo;
-import modelos.AmigoSimplificado;
-import modelos.Contacto;
-import modelos.Pariente;
+import modelos.*;
+
+import java.util.ArrayList;
 
 public class Main {
 
@@ -14,13 +15,20 @@ public class Main {
         AmigoColaborador ac = new AmigoColaborador(c, as);
 
         System.out.println(ac.getNombre());
+        System.out.println(ac.verTarjeta());
+        ac.obtenerContactosSimilares(new ArrayList<String>(), "Pedro");
 
         Pariente p = new Pariente("Pedro Fragoso", "09/09/1980", "pedrito@email.com", "0312456789", "primo", "Av Siempre viva 123");
 
-        System.out.println(p.getNombre());*/
+        System.out.println(p.getNombre());
 
-        Amigo a = new Amigo("Pedro Fragoso", "09/09/1980", "pedrito@email.com", "0312456789", "pedrito", "02/09/2000");
+        Amigo a = new Amigo("Pedro Fragoso", "09/09/1980", "pedrito@email.com", "0312456789", "pedrito", "02/09/2000");*/
 
-        System.out.println(a.verTarjeta());
+        Agenda agenda = new Agenda("Miguelo");
+
+        Amigo a = new Amigo("antonio", "02/02/1990","antonio@email.com", "9865321452", "anotonelo", "03/05/2000");
+        agenda.agregarContacto(a);
+        System.out.println(agenda.totalContactos());
+
     }
 }

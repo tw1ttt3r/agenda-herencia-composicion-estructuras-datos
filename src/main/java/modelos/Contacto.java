@@ -1,6 +1,7 @@
 package modelos;
 
 import interfaces.TarjetaContacto;
+import clasesabstractas.Utils;
 
 import java.sql.Timestamp;
 
@@ -17,6 +18,7 @@ public class Contacto implements TarjetaContacto {
         this.fec_nac = fec_nac;
         this.email = email;
         this.telefono = telefono;
+        this.setCreacion();
     }
 
     public void setCreacion() {
@@ -40,7 +42,7 @@ public class Contacto implements TarjetaContacto {
     }
 
     public String getCreacion() {
-        return "";
+        return Utils.convertirTimestampAFecha(this.creacion);
     }
 
     public String verTarjeta() {
