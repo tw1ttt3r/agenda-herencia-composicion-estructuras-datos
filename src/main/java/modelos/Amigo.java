@@ -31,4 +31,10 @@ public class Amigo extends Contacto{
                 ******************************* 
                 """.formatted(this.getNombre(), this.apodo, this.getCreacion());
     }
+
+    @Override
+    public String toString() {
+        return """
+                """;
+    }
 }

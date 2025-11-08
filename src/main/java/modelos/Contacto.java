@@ -48,6 +48,4 @@ public class Contacto implements TarjetaContacto {
     public String verTarjeta() {
         return "";
     }
-
-
 }
